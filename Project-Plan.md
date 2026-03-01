@@ -4,7 +4,7 @@
 **Project Owner:** Alperen Akyol  
 **Project Supervisor:** Atay Özgövde  
 **Repository:** [AipAkyol/automated-game-testing-and-difficulty-assessment](https://github.com/AipAkyol/automated-game-testing-and-difficulty-assessment)
-
+Note: subject to change
 ---
 
 ## Table of Contents
