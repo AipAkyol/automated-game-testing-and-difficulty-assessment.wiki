@@ -1,10 +1,10 @@
-# Project Plan — Automated Game Testing and Difficulty Assessment
+# Project Plan (Subject to Change) — Automated Game Testing and Difficulty Assessment
 
 **Course:** CmpE 492 – Senior Design Project  
 **Project Owner:** Alperen Akyol  
 **Project Supervisor:** Atay Özgövde  
 **Repository:** [AipAkyol/automated-game-testing-and-difficulty-assessment](https://github.com/AipAkyol/automated-game-testing-and-difficulty-assessment)
-Note: subject to change
+
 ---
 
 ## Table of Contents
