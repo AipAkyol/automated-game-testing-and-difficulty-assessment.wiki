@@ -5,6 +5,7 @@
   - Match-2 games
   - Wiggle Escape–like spatial dependency escape games
   - Match-3 buffer management, Mahjong-like games
+- and also Color Shooter
 - Decided to focus on **Tile Escape**, one of the match-3 games.
 
 ---
