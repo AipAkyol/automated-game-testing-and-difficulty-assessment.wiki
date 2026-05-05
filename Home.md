@@ -1,7 +1,9 @@
 ## Welcome to the automated-game-testing-and-difficulty-assessment wiki!
 
 [Project Plan](https://github.com/AipAkyol/automated-game-testing-and-difficulty-assessment/wiki/Project-Plan)
+
 [HexFall Rules](https://github.com/AipAkyol/automated-game-testing-and-difficulty-assessment/wiki/HexFall-Rules)
+
 [HexFall MDP Spec](https://github.com/AipAkyol/automated-game-testing-and-difficulty-assessment/wiki/HexFall-MDP-Spec)
 
 ### Meetings
