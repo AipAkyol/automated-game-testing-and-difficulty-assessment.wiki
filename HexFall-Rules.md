@@ -61,7 +61,7 @@ The buffer has **exactly 5 slots**. A slot holds one bucket.
 
 **Multiple buckets pulling simultaneously:** Buckets pull whenever a matching slice is available. If multiple buckets in the buffer have matching slices exposed at different bottom-row stacks, they all pull on the same tick.
 
-**Same-color collision rule:** If two buckets of the same color are in the buffer at once, the **fuller one fills first**. The other bucket only starts receiving slices once the fuller one is full and leaves.
+**Same-color collision rule:** If two buckets of the same color are in the buffer at once, the **fuller one fills first**. The other bucket only starts receiving slices once the fuller one is full and leaves. This applies globally — the less-full bucket does not pull from any bottom-row stack while the fuller bucket is in the buffer, even if a matching slice is exposed at a different stack.
 
 **No manual removal:** A bucket cannot be removed from the buffer manually. Once committed, it stays until it fills.
 
@@ -87,6 +87,7 @@ The reserve is a **static, finite grid** of buckets arranged below the hex field
 - When a generator's count reaches 0, it stops producing but remains in place. The cell is still considered occupied for adjacency/reachability purposes.
 - Generators **block reachability** through their own cell, the same way an unpicked bucket does. Reachability does not propagate through a generator-occupied cell, even after the generator is exhausted.
 - Generator output is **deterministic**: same color sequence on every replay of the same level.
+- Generator output **queue is hidden** from the player. Only the remaining count and facing direction are visible; the colors of upcoming buckets are revealed as each bucket is produced.
 
 **? buckets:** Some buckets have unknown color until reached. The color is **deterministic** (same color on every replay of the same level), but is hidden from the player until the bucket becomes reachable. Reaching here means becoming pickable, not necessarily picked.
 
@@ -181,3 +182,4 @@ All other previously-open questions (slice visibility, generator end-of-queue be
 
 - **May 2, 2026:** Initial version. 11 sections. Created in commander chat from prior conversation with user. Open questions in §10 are deliberate — they should be resolved before MDP design begins.
 - **May 2, 2026 (second pass):** Resolved 4 of 5 originally-open questions in a follow-up exchange. Added Visibility subsection to §3 (slices below the top are partially visible based on stack-height and edge-column geometry — Hex Fall is a partial-observability POMDP, not zero-observability). Clarified §5 generator semantics: number = remaining bucket count, generators stay blocking after exhaustion, reachability does not propagate through generator cells. Updated §8 to reference geometric visibility rules. Pinned color count parameter to typical range 5–7 in §9. Only one empirical question remains in §10.
+- **May 5, 2026:** Two clarifications flowing back from `HEXFALL_MDP_SPEC.md` commander review. §4 same-color collision rule now states explicitly that the less-full bucket waits globally, not just at the same stack. §5 generators now state that the output queue is hidden from the player (only count + facing direction visible). Both items were ambiguous in the prior version; the resolutions are confirmed game-mechanics facts, not interpretations.
