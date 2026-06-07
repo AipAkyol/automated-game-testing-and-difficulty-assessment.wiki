@@ -153,8 +153,7 @@ Phase 3 transforms the project's empirical work into a presentation artifact for
  
 * **Poster framing and structure** (in progress, June 7–8): central claim, section layout, chart selection, decisions on residual analysis presentation, mechanic blind spots, RL framing coverage. Mid-draft advisor check-in planned.
 * **Poster production** (June 8–9): final layout, print preparation, content polish. Print deadline approximately June 8 for the June 9 session.
-* **Poster session** (June 9–10): Boğaziçi poster presentation.
-* **Final presentation** (June 12): CmpE 492 final presentation.
+* **Poster session** (June 11): Boğaziçi poster presentation.
 ---
  
 ## 6. Empirical Results Summary
