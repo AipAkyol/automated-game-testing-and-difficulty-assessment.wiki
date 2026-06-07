@@ -3,10 +3,15 @@
 ### A Structural Feature Oracle with Bounded-Rationality Solver Ablations
  
 **Course:** CmpE 492 – Senior Design Project
+
 **Project Owner:** Alperen Akyol
+
 **Project Supervisor:** Atay Özgövde
+
 **Industry Partner:** Paxie Games (Hex Fall corpus and per-level human winrate data; framing subject to confirmation)
+
 **Status as of June 7, 2026:** Empirical work complete (June 2). Poster preparation in progress; presentations June 9–12.
+
 **Original title (March 2026):** *Curiosity-Driven RL for Automated Game Testing & Difficulty Assessment*
  
 ---
