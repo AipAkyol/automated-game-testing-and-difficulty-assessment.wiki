@@ -46,9 +46,8 @@ Both pivots are documented in `DECISIONS.md` (the Paxie focus across April–May
 | **Phase 1** | Feb – 29 March | Foundation, Clog Hypothesis, Portfolio Research | ✅ Complete |
 | **Midterm** | 29 March | Midterm Report Submission | ✅ Complete |
 | **Phase 2** | 30 March – 2 June | Game Focus, Simulator, Pivot, Empirical Work | ✅ Complete |
-| **Phase 3** | 3 June – 12 June | Poster Preparation & Final Presentations | ⏳ In progress |
-| **Poster Presentation** | 9–10 June | Boğaziçi Poster Session | ⏳ Upcoming |
-| **Final Presentation** | 12 June | CmpE 492 Final Presentation | ⏳ Upcoming |
+| **Phase 3** | 3 June – 11 June | Poster Preparation & Final Presentations | ⏳ In progress |
+| **Poster Presentation** | 11 June | Poster Session | ⏳ Upcoming |
  
 ---
  
